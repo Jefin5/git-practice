@@ -1,0 +1,5 @@
+Git is a version-control system.
+A repository stores project history.
+A commit records staged changes.
+The staging area lets me choose what goes into a commit.
+GitHub can host a remote Git repository.
