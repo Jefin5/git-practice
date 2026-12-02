@@ -1,0 +1,4 @@
+DevOps brings development and IT operations practices together.
+Automation helps reduce repetitive manual work.
+Continuous integration checks code changes regularly.
+Monitoring helps teams understand application health.
